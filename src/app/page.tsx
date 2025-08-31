@@ -1,12 +1,10 @@
-import Image from "next/image";
-import TeamButton from "@/components/TeamButton";
-
 export default function Home() {
 	return (
-		<div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-			<main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-				<TeamButton className="bg-red-500" />
-			</main>
+		<div className="pt-12 text-center">
+			<h1 className="mb-4 text-3xl font-bold capitalize">
+				Welcome to my blog!
+			</h1>
+			<p className="text-[16px]">This is Latest Global Market</p>
 		</div>
 	);
 }
